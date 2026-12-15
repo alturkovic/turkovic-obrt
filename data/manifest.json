@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-15",
+    "timestamp": "2026-12-15 19:16 UTC",
+    "file": "archive/poslovnica-savska1-1-01-20261215191604.csv"
+  },
+  {
     "date": "2026-12-14",
     "timestamp": "2026-12-14 13:37 UTC",
     "file": "archive/poslovnica-savska1-1-01-20261214133740.csv"
@@ -138,10 +143,5 @@
     "date": "2026-11-16",
     "timestamp": "2026-11-16 05:57 UTC",
     "file": "archive/poslovnica-savska1-1-01-20261116055753.csv"
-  },
-  {
-    "date": "2026-11-15",
-    "timestamp": "2026-11-15 05:57 UTC",
-    "file": "archive/poslovnica-savska1-1-01-20261115055759.csv"
   }
 ]
