@@ -1,5 +1,10 @@
 [
   {
+    "date": "2027-01-02",
+    "timestamp": "2027-01-02 05:44 UTC",
+    "file": "archive/poslovnica-savska1-1-01-20270102054441.csv"
+  },
+  {
     "date": "2027-01-01",
     "timestamp": "2027-01-01 06:20 UTC",
     "file": "archive/poslovnica-savska1-1-01-20270101062000.csv"
